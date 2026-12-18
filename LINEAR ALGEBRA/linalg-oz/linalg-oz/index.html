@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Linear Algebra of Oz</title><link rel="stylesheet" href="style.css"></head><body>
+<header id="nav"></header><main>
+<section class="hero"><h1>Linear Algebra of Oz<span>Defy dimensions.</span></h1>
+<p class="lead">Seven calculators, one per topic from our course. Each one shows the working, not just the answer, so you can follow the mathematics behind every result.</p></section>
+<h2>What is Linear Algebra?</h2>
+<div class="box"><p>Linear algebra studies vectors, matrices and the linear maps between them. It powers computer graphics, machine learning, engineering simulations, search ranking and data analysis. Systems of equations, transformations and eigenvalues all grow from the same idea: <i>linear combinations</i>.</p>
+<p class="formula" style="padding-left:1rem">Ax = b &nbsp;·&nbsp; T(x) = Ax &nbsp;·&nbsp; Av = λv</p></div>
+<h2>Choose a topic</h2><div class="grid" id="tiles"></div>
+<h2>How to use</h2><div class="box">Open a topic, pick an operation, set the matrix size, fill in the grid (fractions like <code>1/2</code> work) and press Calculate. Each result shows Your Input, the Solution steps and the Answer.</div>
+</main><script src="la.js"></script><script>LA.nav('');document.getElementById('tiles').innerHTML=LA.pages.map(p=>`<a class="tile" href="${p[0]}"><i>${p[2]}</i><h3>${p[1]}</h3><p>${p[3]}</p></a>`).join('')</script></body></html>
